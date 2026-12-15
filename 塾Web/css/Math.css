@@ -1,0 +1,474 @@
+
+/* =========================
+   全体設定
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans JP", sans-serif;
+    background-color: #faf8f3;
+    color: #40382f;
+    line-height: 1.8;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================
+   ヘッダー
+========================= */
+
+.header {
+    background-color: #fff;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #80613f;
+    white-space: nowrap;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 13px;
+}
+
+.navigation a:hover {
+    color: #a77c4f;
+}
+
+
+/* =========================
+   トップ
+========================= */
+
+.hero {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-subtitle {
+    color: #96754f;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-family: serif;
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.hero-description {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    height: 380px;
+    border-radius: 12px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #896b49;
+    color: white;
+    border-radius: 5px;
+}
+
+.main-button:hover {
+    background-color: #6f5234;
+}
+
+
+/* =========================
+   共通セクション
+========================= */
+
+.section {
+    padding: 75px 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-subtitle {
+    color: #a27c51;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.section-heading h2 {
+    font-family: serif;
+    font-size: 32px;
+    margin: 5px 0;
+}
+
+
+/* =========================
+   塾について
+========================= */
+
+.about {
+    background-color: #f0e9dd;
+}
+
+.about-content,
+.teacher-content {
+    max-width: 950px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img,
+.teacher-image img {
+    height: 300px;
+    border-radius: 10px;
+}
+
+.about-text h3,
+.teacher-text h3 {
+    font-family: serif;
+    font-size: 23px;
+}
+
+
+/* =========================
+   指導内容
+========================= */
+
+.lesson-cards {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.lesson-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.lesson-card img {
+    height: 160px;
+    border-radius: 7px;
+}
+
+.lesson-card h3 {
+    color: #80613f;
+}
+
+
+/* =========================
+   料金
+========================= */
+
+.price {
+    background-color: #f0e9dd;
+}
+
+.price-box {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.price-label {
+    font-size: 20px;
+    font-weight: bold;
+    color: #80613f;
+}
+
+.price-number {
+    font-size: 55px;
+    font-weight: bold;
+    color: #80613f;
+    margin: 5px;
+}
+
+.price-number span {
+    font-size: 22px;
+}
+
+.price-note {
+    font-size: 18px;
+    color: #777;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   カレンダー
+========================= */
+
+.schedule-description {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.calendar {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.calendar-header h3 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.calendar-header button {
+    background-color: #896b49;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.calendar-header button:hover {
+    background-color: #6f5234;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.calendar-day {
+    min-width: 0;
+    min-height: 95px;
+    padding: 8px 3px;
+    border-radius: 5px;
+    background-color: #f7f5f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.calendar-weekday {
+    min-height: auto;
+    background-color: #896b49;
+    color: white;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+.calendar-day:first-child {
+    color: #b45a50;
+}
+
+.calendar-day:nth-child(7) {
+    color: #527da5;
+}
+
+.calendar-weekday:first-child,
+.calendar-weekday:nth-child(7) {
+    color: white;
+}
+
+.date {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.open-time {
+    font-size: 11px;
+    color: #287a45;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.closed-label {
+    font-size: 11px;
+    color: #999;
+}
+
+.empty {
+    background: none;
+}
+
+.calendar-note {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   先生紹介
+========================= */
+
+.teacher {
+    background-color: #f0e9dd;
+}
+
+
+/* =========================
+   お問い合わせ
+========================= */
+
+.contact-box {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+/* =========================
+   フッター
+========================= */
+
+.footer {
+    background-color: #6f573e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+
+/* =========================
+   スマホ対応
+========================= */
+
+@media (max-width: 750px) {
+
+    .header-inner {
+        flex-direction: column;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 10px 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+        gap: 25px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .about-content,
+    .teacher-content {
+        grid-template-columns: 1fr;
+    }
+
+    .lesson-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .lesson-card img {
+        height: 200px;
+    }
+
+    .calendar {
+        padding: 10px 5px;
+    }
+
+    .calendar-day {
+        min-height: 72px;
+        padding: 5px 1px;
+    }
+
+    .calendar-header h3 {
+        font-size: 18px;
+    }
+
+    .calendar-header button {
+        padding: 8px 10px;
+    }
+
+    .date {
+        font-size: 12px;
+    }
+
+    .open-time,
+    .closed-label {
+        font-size: 9px;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+}
