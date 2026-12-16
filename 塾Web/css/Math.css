@@ -344,15 +344,20 @@ button {
 }
 
 .open-time {
-    font-size: 11px;
+    font-size: 12px;
     color: #287a45;
     font-weight: bold;
     overflow-wrap: anywhere;
 }
 
 .closed-label {
+    font-size: 13px;
+    color: #ff0000;
+}
+
+.undecided-label {
     font-size: 11px;
-    color: #999;
+    color: #777;
 }
 
 .empty {
